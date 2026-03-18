@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TestingNugetComics/TestingNugetComics.csproj" Id="576a9aa4-3c35-42e2-a558-2ab8a34ccc54" />
+  <Project Path="MarvelComicsAJ.csproj" />
+</Solution>

@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>Comics Full Flama De Jack</Title>
+    <Authors>$(AssemblyName)Comics,Adrian,Jacek,Spiderman</Authors>
+    <Description>Una lista de comics (muy emotiva y sincera)</Description>
+    <PackageTags>comics;adrian;jacek;spiderman</PackageTags>
+    <PackageIcon>shared image.png</PackageIcon>
+    <Version>2.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.5-beta1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="shared image.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
